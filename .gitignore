@@ -1,0 +1,15 @@
+# Excel temporary files
+~$*.xlsm
+~$*.xlsx
+*.tmp
+
+# VBA build artifacts
+build/*.xlsm.bak
+
+# System files
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# VBA source export temp
+*.export-tmp/
